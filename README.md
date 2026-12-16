@@ -14,7 +14,7 @@ Use it for SEO rank tracking, SERP monitoring, ad intelligence, market research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Yahoo Search API](#yahoo-search-api) | `/v2/yahoo/search` | 1 | Query Yahoo via API and retrieve structured organic results with country and language. |
+| [Yahoo Search API](#yahoo-search-api) | `/v2/yahoo/search` | 100 | Query Yahoo via API and retrieve structured organic results with country and language. |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 Query Yahoo via API and retrieve structured organic results with country and language.
 
-`GET | POST https://api.piloterr.com/v2/yahoo/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/yahoo/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -211,7 +211,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/yahoo/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/yahoo/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Yahoo API return?
 
